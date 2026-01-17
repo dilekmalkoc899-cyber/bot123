@@ -1,0 +1,19 @@
+{
+  "name": "study-tracker-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for study tracker",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1",
+    "module-alias": "^2.2.3",
+    "node-cron": "^3.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0",
+    "uuid": "^9.0.1"
+  }
+}
